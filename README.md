@@ -5,7 +5,7 @@ I’m an AI/ML Engineer & Data Scientist who builds end-to-end, production-ready
 
 Recently, my focus has expanded to Generative AI, including RAG systems, AI agents, and LLM-powered applications, along with designing and maintaining scalable ML and data pipelines in production environments. I enjoy working close to real-world systems, ensuring models are not just accurate, but reliable, observable, and impactful in practice.
 
-I’ve applied these skills across multiple domains such as Marketing Tech, Sales Tech, Retail, Pharmacy, and Energy, and I’m driven by solving meaningful problems using practical, well-engineered AI solutions.
+I’ve applied these skills across multiple domains such as Marketing Tech, Sales Tech, Retail, Pharmacy, and Energy, Property Insurance and I’m driven by solving meaningful problems using practical, well-engineered AI solutions.
 
 ### 💼 Professional Experience
 - **Senior Machine Learning Ops Engineer** | FM (Factory Mutual) | _Apr 2026 - Present_
